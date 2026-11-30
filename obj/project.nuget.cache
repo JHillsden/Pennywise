@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "a7yemlkwpIE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Pennywise.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jack\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\Jack\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
