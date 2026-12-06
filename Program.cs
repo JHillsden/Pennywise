@@ -1,11 +1,14 @@
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddControllers();
+
 // Register Swagger services
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
+app.MapControllers();
 
 // Configure Swagger
 if (app.Environment.IsDevelopment())
