@@ -1,5 +1,9 @@
 
+using Microsoft.EntityFrameworkCore;
+using Pennywise.API.Data;
+
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<PennywiseDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddControllers();
 
