@@ -49,6 +49,37 @@ namespace Pennywise.API.Controllers
             return Ok(category);
         }
 
+        [HttpPut("{id}")]
+        public IActionResult UpdateCategory(int id, [FromBody] UpdateCategoryDto updateCategoryDto)
+        {
+            var category = _Categories.FirstOrDefault(c => c.Id == id);
+
+            if(category == null)
+            {
+                return NotFound();
+            }
+
+            category.Name = updateCategoryDto.Name;
+            category.Description = updateCategoryDto.Description;
+
+            return NoContent();
+        }
+
+        [HttpDelete("{id}")]
+        public IActionResult DeleteCategory(int id)
+        {
+            var category = _Categories.FirstOrDefault(c => c.Id == id);
+
+            if (category == null)
+            {
+                return NotFound();
+            }
+
+            _Categories.Remove(category);
+            return NoContent();
+        }
+
+
     }
     
 }

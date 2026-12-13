@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\dtos\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:dtos\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\pennywise.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:pennywise.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5AC0770D-707F-8B59-8455-0FA957849EE9}|Pennywise.API.csproj|c:\\users\\jack\\documents\\devproj\\pennywise\\pennywise.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
@@ -38,24 +42,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "UpdateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\DTOs\\UpdateCategoryDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\DTOs\\UpdateCategoryDto.cs",
+              "RelativeToolTip": "DTOs\\UpdateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:59:45.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "CreateCategoryDto.cs",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\DTOs\\CreateCategoryDto.cs",
               "RelativeDocumentMoniker": "DTOs\\CreateCategoryDto.cs",
-              "ToolTip": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\DTOs\\CreateCategoryDto.cs*",
-              "RelativeToolTip": "DTOs\\CreateCategoryDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\DTOs\\CreateCategoryDto.cs",
+              "RelativeToolTip": "DTOs\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T16:55:37.051Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Pennywise.API",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Pennywise.API.csproj",
               "RelativeDocumentMoniker": "Pennywise.API.csproj",
@@ -67,24 +84,8 @@
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{66f449b5-c823-40bc-9016-02b4d06a1a8e}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "README.md",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\README.md",
               "RelativeDocumentMoniker": "README.md",
@@ -96,20 +97,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "CategoriesController.cs",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Controllers\\CategoriesController.cs",
               "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Controllers\\CategoriesController.cs*",
-              "RelativeToolTip": "Controllers\\CategoriesController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwE4AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T21:32:08.361Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Models\\Category.cs",
               "RelativeDocumentMoniker": "Models\\Category.cs",
@@ -122,20 +123,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T22:33:25.634Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\Jack\\Documents\\DevProj\\Pennywise\\Pennywise.API\\.gitignore",
               "RelativeDocumentMoniker": ".gitignore",
