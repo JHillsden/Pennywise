@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Pennywise.API.Models;
 using Pennywise.API.DTOs;
+using Pennywise.API.Data;
 
 namespace Pennywise.API.Controllers
 {
@@ -8,6 +9,12 @@ namespace Pennywise.API.Controllers
     [Route("api/[controller]")]
     public class CategoriesController : ControllerBase
     {
+        private readonly PennywiseDbContext _context;
+
+        public CategoriesController(PennywiseDbContext context)
+        {
+            _context = context;
+        }
 
         private static readonly List<Category> _Categories = new()
         {
@@ -78,6 +85,8 @@ namespace Pennywise.API.Controllers
             _Categories.Remove(category);
             return NoContent();
         }
+
+
 
 
     }
