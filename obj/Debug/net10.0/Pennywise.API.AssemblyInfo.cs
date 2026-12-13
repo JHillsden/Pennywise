@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pennywise.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+553f6c0018d34616acba19b9755a470ea856b3b5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+96a1f23516c92d06fb6e81db4369b0f68ca15ba7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pennywise.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pennywise.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

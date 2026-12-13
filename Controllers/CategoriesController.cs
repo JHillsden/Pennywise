@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Pennywise.API.Models;
+using Pennywise.API.DTOs;
 
 namespace Pennywise.API.Controllers
 {
@@ -21,9 +22,15 @@ namespace Pennywise.API.Controllers
         }
 
         [HttpPost]
-        public IActionResult CreateCategory([FromBody] Category category)
+        public IActionResult CreateCategory([FromBody] CreateCategoryDto categoryDto)
         {
-            category.Id = _Categories.Count + 1;
+            Category category = new Category
+            {
+                Id = _Categories.Count + 1,
+                Name = categoryDto.Name,
+                Description = categoryDto.Description
+            };
+            
             _Categories.Add(category);
             return CreatedAtAction(nameof(GetCategory), new {id = category.Id}, category);
         }
