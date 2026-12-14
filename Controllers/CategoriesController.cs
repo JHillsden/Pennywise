@@ -2,6 +2,7 @@
 using Pennywise.API.Models;
 using Pennywise.API.DTOs;
 using Pennywise.API.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace Pennywise.API.Controllers
 {
@@ -23,30 +24,31 @@ namespace Pennywise.API.Controllers
         };
 
         [HttpGet]
-        public IActionResult GetCategories()
-        {            
-            return Ok(_Categories);
+        public async Task<IActionResult> GetCategories()
+        {
+            var categories = await _context.Categories.ToListAsync();
+            return Ok(categories);
         }
 
         [HttpPost]
-        public IActionResult CreateCategory([FromBody] CreateCategoryDto categoryDto)
+        public async Task<IActionResult> CreateCategory([FromBody] CreateCategoryDto categoryDto)
         {
             Category category = new Category
-            {
-                Id = _Categories.Count + 1,
+            {                
                 Name = categoryDto.Name,
                 Description = categoryDto.Description
             };
             
-            _Categories.Add(category);
+            _context.Categories.Add(category);
+            await _context.SaveChangesAsync();
             return CreatedAtAction(nameof(GetCategory), new {id = category.Id}, category);
         }
 
 
         [HttpGet("{id}")]
-        public IActionResult GetCategory(int id)
+        public async Task<IActionResult> GetCategory(int id)
         {
-            var category = _Categories.FirstOrDefault(c => c.Id == id);
+            var category = await _context.Categories.FirstOrDefaultAsync(c => c.Id == id);
 
             if (category == null)
             {
@@ -57,9 +59,9 @@ namespace Pennywise.API.Controllers
         }
 
         [HttpPut("{id}")]
-        public IActionResult UpdateCategory(int id, [FromBody] UpdateCategoryDto updateCategoryDto)
+        public async Task<IActionResult> UpdateCategory(int id, [FromBody] UpdateCategoryDto updateCategoryDto)
         {
-            var category = _Categories.FirstOrDefault(c => c.Id == id);
+            var category = await _context.Categories.FirstOrDefaultAsync(c => c.Id == id);
 
             if(category == null)
             {
@@ -68,21 +70,23 @@ namespace Pennywise.API.Controllers
 
             category.Name = updateCategoryDto.Name;
             category.Description = updateCategoryDto.Description;
+            await _context.SaveChangesAsync();
 
             return NoContent();
         }
 
         [HttpDelete("{id}")]
-        public IActionResult DeleteCategory(int id)
+        public async Task<IActionResult> DeleteCategory(int id)
         {
-            var category = _Categories.FirstOrDefault(c => c.Id == id);
+            var category = await _context.Categories.FirstOrDefaultAsync(c => c.Id == id);
 
             if (category == null)
             {
                 return NotFound();
             }
 
-            _Categories.Remove(category);
+            _context.Categories.Remove(category);
+            await _context.SaveChangesAsync();
             return NoContent();
         }
 
