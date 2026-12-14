@@ -15,13 +15,7 @@ namespace Pennywise.API.Controllers
         public CategoriesController(PennywiseDbContext context)
         {
             _context = context;
-        }
-
-        private static readonly List<Category> _Categories = new()
-        {
-            new Category { Id = 1, Name = "Food", Description = "Groceries and dining"},
-            new Category { Id = 2, Name = "Transport", Description = "Public transport and fuel"}
-        };
+        }      
 
         [HttpGet]
         public async Task<IActionResult> GetCategories()
